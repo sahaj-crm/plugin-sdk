@@ -119,9 +119,9 @@ apiKey := req.Settings["api_key"]
 apiKey := ev.Settings["api_key"]
 ```
 
-Only the calling plugin's settings are included. `secret` settings are
-never returned by the admin API after saving; submitting an empty secret keeps
-the existing value.
+Only the calling plugin's settings are included. `secret` settings are masked
+in the admin UI with a show/hide toggle; the API returns their values to
+admins like any other setting.
 
 ## Using field values in `handle`
 

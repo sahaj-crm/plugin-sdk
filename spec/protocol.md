@@ -112,12 +112,13 @@ Plugins can declare deployment-wide settings in the manifest:
 }
 ```
 
-Manifest settings use the same `Setting` object described below. `secret` is
-only meaningful for manifest settings.
+Manifest settings use the same `Setting` object described below. `secret` only
+applies to manifest settings: it marks a credential, which the admin UI renders
+masked with a show/hide toggle.
 
 Settings are namespaced by plugin. The host passes only the calling
-plugin's settings as `settings` in `contribute` and `handle`. A blank secret
-value on save keeps the previous value.
+plugin's settings as `settings` in `contribute` and `handle`. The admin API
+returns secret values to admins like any other setting.
 
 ## Transport rules
 
@@ -216,7 +217,7 @@ Deployment settings and contributed entity fields share this object:
 | `placeholder` | string | no | input placeholder |
 | `note` | string | no | helper text under the input |
 | `options` | array | no | choices for `select` / `checkboxes` |
-| `secret` | bool | no | hide admin value; only meaningful for manifest settings |
+| `secret` | bool | no | mark a credential; the admin UI masks it. Only meaningful for manifest settings |
 
 ### Special field types
 

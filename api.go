@@ -68,8 +68,8 @@ type Manifest struct {
 }
 
 // Setting describes one field. The same shape is used for deployment-wide
-// settings and for entity-contributed fields. Secret is only meaningful for
-// manifest settings.
+// settings and for entity-contributed fields. Secret only applies to manifest
+// settings: it marks a credential, which the admin UI renders masked.
 type Setting struct {
 	Name        string   `json:"name"`
 	Key         string   `json:"key"`
