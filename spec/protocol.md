@@ -216,6 +216,7 @@ Deployment settings and contributed entity fields share this object:
 | `mode` | string | no | render/validation mode; `required` marks required |
 | `placeholder` | string | no | input placeholder |
 | `note` | string | no | helper text under the input |
+| `info` | string | no | tooltip text shown next to the field label |
 | `options` | array | no | choices for `select` / `checkboxes` |
 | `secret` | bool | no | mark a credential; the admin UI masks it. Only meaningful for manifest settings |
 

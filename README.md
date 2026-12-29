@@ -63,7 +63,8 @@ for deployment settings:
       "name": "Enable the example feature",
       "key": "opt_in",
       "type": "checkbox",
-      "note": "Stored under the plugin's own data."
+      "note": "Stored under the plugin's own data.",
+      "info": "Shown as a tooltip next to the field label."
     }
   ]
 }
@@ -73,6 +74,7 @@ for deployment settings:
   `plugin[<plugin>][<key>]` for the form and stores the value under the
   simple key in `plugin_data`.
 - `note` renders as help text below the field.
+- `info` renders as a tooltip next to the field label.
 - Special types: `textarea`, `select`, `checkbox`, `checkboxes`, `date`,
   `datetime`, `duration`, `route`.
 - Any other valid HTML input type works: `text`, `email`, `url`, `tel`,

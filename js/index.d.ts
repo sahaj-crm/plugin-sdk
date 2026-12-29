@@ -9,6 +9,7 @@ export interface Setting {
   mode?: string;
   placeholder?: string;
   note?: string;
+  info?: string;
   options?: Option[];
   value?: unknown;
   secret?: boolean;

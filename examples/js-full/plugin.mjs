@@ -17,6 +17,7 @@ serve({
         key: "feature_enabled",
         type: "checkbox",
         note: "Stored under the plugin's own data.",
+        info: "Shown as a tooltip next to the label.",
       }, {
         name: "Full JavaScript mode",
         key: "feature_mode",

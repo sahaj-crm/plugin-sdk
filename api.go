@@ -78,6 +78,7 @@ type Setting struct {
 	Mode        string   `json:"mode,omitempty"`
 	Placeholder string   `json:"placeholder,omitempty"`
 	Note        string   `json:"note,omitempty"`
+	Info        string   `json:"info,omitempty"` // tooltip shown next to the field label
 	Options     []Option `json:"options,omitempty"`
 	Secret      bool     `json:"secret,omitempty"`
 }

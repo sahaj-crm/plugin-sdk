@@ -32,6 +32,7 @@ func (Plugin) Contribute(
 			Key:  "feature_enabled",
 			Type: pluginAPI.FieldCheckbox,
 			Note: "Note about this checkbox",
+			Info: "Shown as a tooltip next to the label.",
 		}, {
 			Name:  "Full Go mode",
 			Key:   "feature_mode",

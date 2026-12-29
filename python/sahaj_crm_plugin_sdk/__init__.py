@@ -39,6 +39,7 @@ class Setting(TypedDict, total=False):
     mode: str
     placeholder: str
     note: str
+    info: str
     options: list[dict[str, Any]]
     value: Any
     secret: bool
